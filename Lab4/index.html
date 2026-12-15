@@ -1,0 +1,39 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ЛР4 - Архітектура IoT-рішення: застосунок + БД (Web Things) - Storyboard</title><meta name="description" content="OrbitLab: схема/БД/Swagger/API/веб-UI. Частково закриває (схема UML/ER не показана, Web Thing напряму не показаний)."><style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#182033;--muted:#5b6475;--line:#e6e8ef;--accent:#2f6feb;--ok:#1a8a5c;--warn:#b86a00;--bad:#c23b3b;}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Roboto,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;font-size:16px}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 16px 40px}
+.top{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px;font-weight:600} h2{font-size:20px;margin:28px 0 10px;font-weight:600} h3{font-size:17px;margin:20px 0 8px;font-weight:600}
+p{margin:0 0 10px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.tag{display:inline-block;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:500;background:#eef3ff;color:#2f5fca;margin-bottom:10px}
+.tag.ok{background:#ebf7f1;color:#1a7a52}.tag.warn{background:#fff6e8;color:#a85f00}.tag.bad{background:#fdeeee;color:#b83a3a}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.btn{display:inline-block;margin-top:10px;padding:10px 14px;border-radius:10px;background:#1f5fd6;color:#fff;font-weight:500;text-decoration:none}
+.btn:hover{text-decoration:none;background:#1a52ba}
+.meta{font-size:14px;color:var(--muted);margin-top:6px}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.frames figure{margin:0;min-width:0}.frames img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block;background:#ddd}
+.frames figcaption{font-size:13px;color:var(--muted);margin-top:6px;word-break:break-word}
+.table-wrap{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:#f7f8fb;font-weight:600}tr:last-child td{border-bottom:none}
+code{background:#f2f4f8;padding:1px 5px;border-radius:5px;font-size:0.92em;word-break:break-word}
+ul{margin:0 0 10px 20px;padding:0}li{margin:0 0 6px}
+.note{padding:14px 16px;border-radius:12px;background:#fff8e8;border:1px solid #f0dfb8;color:#6a4a00;margin:16px 0}
+.footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:flex-start}
+.sdev-glass-badge{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;background:linear-gradient(180deg,rgba(32,38,58,0.78),rgba(20,24,40,0.84));border:1px solid rgba(255,255,255,0.16);box-shadow:0 10px 28px rgba(0,0,0,0.22),inset 0 1px 0 rgba(255,255,255,0.18);color:#f3f5fa;text-decoration:none;font-size:14px;font-weight:500;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);line-height:1.2}
+.sdev-glass-badge:hover{text-decoration:none;transform:translateY(-1px)}
+.sdev-glass-badge__logo{width:28px;height:28px;display:block;flex:0 0 28px}
+.sdev-glass-badge__label{display:block;white-space:nowrap}
+@media (max-width:640px){h1{font-size:24px}.wrap{padding:18px 14px 32px}.sdev-glass-badge__label{white-space:normal}}
+</style></head>
+<body><div class="wrap"><p><a href="../index.html">← До списку лабораторних</a></p>
+<div class="top"><div><p class="tag">AtARK 2026 / Lab4</p><h1>ЛР4 - Архітектура IoT-рішення: застосунок + БД (Web Things)</h1><p class="muted">OrbitLab: схема/БД/Swagger/API/веб-UI. Частково закриває (схема UML/ER не показана, Web Thing напряму не показаний).</p></div></div>
+<div class="note">Чернетка розкадровки зібрана за фактичними кадрами відео (frame audit). Це не фінальна озвучка і не заміна звіту. Перед записом фінального голосу перевір відповідність методичці 2024.</div>
+<h2>Ключові кадри (з відео)</h2><div class="frames"><figure><img src="frames/t0000s.jpg" alt="Кадр t0000s.jpg" loading="lazy" width="640" height="360"><figcaption>t0000s.jpg</figcaption></figure><figure><img src="frames/t0040s.jpg" alt="Кадр t0040s.jpg" loading="lazy" width="640" height="360"><figcaption>t0040s.jpg</figcaption></figure><figure><img src="frames/t0080s.jpg" alt="Кадр t0080s.jpg" loading="lazy" width="640" height="360"><figcaption>t0080s.jpg</figcaption></figure><figure><img src="frames/t0120s.jpg" alt="Кадр t0120s.jpg" loading="lazy" width="640" height="360"><figcaption>t0120s.jpg</figcaption></figure><figure><img src="frames/t0160s.jpg" alt="Кадр t0160s.jpg" loading="lazy" width="640" height="360"><figcaption>t0160s.jpg</figcaption></figure></div>
+<p class='muted'>Розкадровка ще готується.</p>
+<footer class="footer"><a class="sdev-glass-badge" href="https://s-dev.tech" target="_blank" rel="noopener noreferrer nofollow" aria-label="Розробка сайту - s-dev.tech"><img class="sdev-glass-badge__logo" src="../sdev-logo.svg" alt="S-DEV logo" width="28" height="28" loading="lazy" decoding="async"><span class="sdev-glass-badge__label">Розробка сайту - s-dev.tech</span></a></footer>
+</div></body></html>

@@ -1,0 +1,97 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ЛР2 - Налаштування комп&#x27;ютера і програми для IoT - Storyboard</title><meta name="description" content="VS Code + термінал: venv, pip install, pg_isready, systemctl postgresql, uvicorn /api/health 200. Без плати."><style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#182033;--muted:#5b6475;--line:#e6e8ef;--accent:#2f6feb;--ok:#1a8a5c;--warn:#b86a00;--bad:#c23b3b;}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Roboto,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;font-size:16px}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 16px 40px}
+.top{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px;font-weight:600} h2{font-size:20px;margin:28px 0 10px;font-weight:600} h3{font-size:17px;margin:20px 0 8px;font-weight:600}
+p{margin:0 0 10px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0}
+.tag{display:inline-block;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:500;background:#eef3ff;color:#2f5fca;margin-bottom:10px}
+.tag.ok{background:#ebf7f1;color:#1a7a52}.tag.warn{background:#fff6e8;color:#a85f00}.tag.bad{background:#fdeeee;color:#b83a3a}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.btn{display:inline-block;margin-top:10px;padding:10px 14px;border-radius:10px;background:#1f5fd6;color:#fff;font-weight:500;text-decoration:none}
+.btn:hover{text-decoration:none;background:#1a52ba}
+.meta{font-size:14px;color:var(--muted);margin-top:6px}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.frames figure{margin:0;min-width:0}.frames img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block;background:#ddd}
+.frames figcaption{font-size:13px;color:var(--muted);margin-top:6px;word-break:break-word}
+.table-wrap{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:720px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:#f7f8fb;font-weight:600}tr:last-child td{border-bottom:none}
+code{background:#f2f4f8;padding:1px 5px;border-radius:5px;font-size:0.92em;word-break:break-word}
+ul{margin:0 0 10px 20px;padding:0}li{margin:0 0 6px}
+.note{padding:14px 16px;border-radius:12px;background:#fff8e8;border:1px solid #f0dfb8;color:#6a4a00;margin:16px 0}
+.footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:flex-start}
+.sdev-glass-badge{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;background:linear-gradient(180deg,rgba(32,38,58,0.78),rgba(20,24,40,0.84));border:1px solid rgba(255,255,255,0.16);box-shadow:0 10px 28px rgba(0,0,0,0.22),inset 0 1px 0 rgba(255,255,255,0.18);color:#f3f5fa;text-decoration:none;font-size:14px;font-weight:500;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);line-height:1.2}
+.sdev-glass-badge:hover{text-decoration:none;transform:translateY(-1px)}
+.sdev-glass-badge__logo{width:28px;height:28px;display:block;flex:0 0 28px}
+.sdev-glass-badge__label{display:block;white-space:nowrap}
+@media (max-width:640px){h1{font-size:24px}.wrap{padding:18px 14px 32px}.sdev-glass-badge__label{white-space:normal}}
+</style></head>
+<body><div class="wrap"><p><a href="../index.html">← До списку лабораторних</a></p>
+<div class="top"><div><p class="tag">AtARK 2026 / Lab2</p><h1>ЛР2 - Налаштування комп&#x27;ютера і програми для IoT</h1><p class="muted">VS Code + термінал: venv, pip install, pg_isready, systemctl postgresql, uvicorn /api/health 200. Без плати.</p></div></div>
+<div class="note"><strong>Статус: попередня розкадровка.</strong> Vision-аудит кадрів ЛР2 ще не завершено на момент публікації цього preview - описи потребують підтвердження по фактичних кадрах.</div>
+<h2>Ключові кадри (з відео)</h2><div class="frames"><figure><img src="frames/t0000s.jpg" alt="Кадр t0000s.jpg" loading="lazy" width="640" height="360"><figcaption>t0000s.jpg</figcaption></figure><figure><img src="frames/t0040s.jpg" alt="Кадр t0040s.jpg" loading="lazy" width="640" height="360"><figcaption>t0040s.jpg</figcaption></figure><figure><img src="frames/t0080s.jpg" alt="Кадр t0080s.jpg" loading="lazy" width="640" height="360"><figcaption>t0080s.jpg</figcaption></figure><figure><img src="frames/t0120s.jpg" alt="Кадр t0120s.jpg" loading="lazy" width="640" height="360"><figcaption>t0120s.jpg</figcaption></figure><figure><img src="frames/t0160s.jpg" alt="Кадр t0160s.jpg" loading="lazy" width="640" height="360"><figcaption>t0160s.jpg</figcaption></figure></div>
+<h1>STORYBOARD - ЛР2 (AtARK / OrbitLab)</h1>
+
+<p>Джерело відео: <code>~/university_work/deliverables/AtARK/video_v5_deepseek/Lab2/Видео_ЛР2_OrbitLab_короткое.mp4</code></p>
+<p>Тривалість джерела: 184.4 с. Кадрів uniform (1/10с): 19 + last. Scene-кадрів: 5.</p>
+<p>Stray-кандидати (1-3с): scene_001_8.47s (7.47-9.47s), scene_004_116.77s (115.77-117.77s) - ПОТРЕБУЮТЬ ПІДТВЕРДЖЕННЯ за кадрами (vision audit у процесі).</p>
+<p>SRT: <code>/tmp/opencode/atark_srt/Lab2.srt</code> (для звірки; не доказ кадру).</p>
+
+<h2>Статус</h2>
+<ul>
+<li><strong>Vision-аудит кадрів: у процесі (ще не завершено на момент збірки цього preview).</strong></li>
+</ul>
+<ul>
+<li>Ця розкадровка є попередньою за структурою (таймкоди/сцени відомі), але описи кадрів мають бути підтверджені фактами з vision audit.</li>
+</ul>
+
+<h2>Критичний висновок по методичці 2024 (попередній)</h2>
+<ul>
+<li>Методичка вимагає для ЛР2: &quot;настройки компьютера и программы для IoT&quot; (налаштування середовища/комп&#x27;ютера/програми для IoT).</li>
+</ul>
+<ul>
+<li>За SRT/контекстом проєкту очікується: VS Code/термінал, venv/pip install, PostgreSQL/pg_isready, uvicorn /api/health 200.</li>
+</ul>
+<ul>
+<li>Підтвердження по кадрах: очікується з vision audit.</li>
+</ul>
+
+<h2>Плати/пристрої (попередньо)</h2>
+<ul>
+<li>Фізична плата: не очікується (ЛР2 про налаштування середовища). Підтвердити після vision audit.</li>
+</ul>
+
+<h2>Попередня структура сцен (за scene boundaries, без фактології кадрів)</h2>
+
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Таймкод (орієнт.)</th><th>Кадр</th><th>Статус</th></tr></thead><tbody>
+</tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>1</th><th>00:00:00</th><th>scene_000_0.50s.jpg</th><th>Потрібен vision audit</th></tr></thead><tbody>
+</tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>2</th><th>00:00:08.5</th><th>scene_001_8.47s.jpg</th><th>Stray candidate 7.47-9.47s - потрібна перевірка</th></tr></thead><tbody>
+</tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>3</th><th>00:00:23.2</th><th>scene_002_23.20s.jpg</th><th>Потрібен vision audit</th></tr></thead><tbody>
+</tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>4</th><th>00:01:40.0</th><th>scene_003_100.00s.jpg</th><th>Потрібен vision audit</th></tr></thead><tbody>
+</tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>5</th><th>00:01:56.8</th><th>scene_004_116.77s.jpg</th><th>Stray candidate 115.77-117.77s - потрібна перевірка</th></tr></thead><tbody>
+</tbody></table></div>
+
+<h2>Що зробити після vision audit</h2>
+<ul>
+<li>Заповнити таблицю фактичним змістом кадрів.</li>
+</ul>
+<ul>
+<li>Підтвердити/спростувати stray-кандидати.</li>
+</ul>
+<ul>
+<li>Звірити з методичкою 2024 (налаштування комп&#x27;ютера і програми для IoT).</li>
+</ul>
+<ul>
+<li>Зафіксувати розбіжності SRT vs кадри.</li>
+</ul>
+<footer class="footer"><a class="sdev-glass-badge" href="https://s-dev.tech" target="_blank" rel="noopener noreferrer nofollow" aria-label="Розробка сайту - s-dev.tech"><img class="sdev-glass-badge__logo" src="../sdev-logo.svg" alt="S-DEV logo" width="28" height="28" loading="lazy" decoding="async"><span class="sdev-glass-badge__label">Розробка сайту - s-dev.tech</span></a></footer>
+</div></body></html>
